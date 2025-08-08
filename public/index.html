@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zurvive - Horde Survival</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="ui">
+    <div class="top-bar">
+      <div class="logo">ZURVIVE</div>
+      <div class="stats">
+        <div class="stat"><span id="wave">Wave 1</span></div>
+        <div class="stat"><span id="killCount">Kills 0</span></div>
+        <div class="stat"><span id="fps">FPS --</span></div>
+      </div>
+    </div>
+    <div class="health-wrapper">
+      <div class="health-bar-bg"><div class="health-bar" id="healthBar"></div></div>
+      <div class="health-label" id="healthLabel">100 / 100</div>
+    </div>
+    <div id="message" class="message hidden"></div>
+  </div>
+  <canvas id="game"></canvas>
+  <link rel="modulepreload" href="./js/core/input.js">
+  <link rel="modulepreload" href="./js/core/engine.js">
+  <link rel="modulepreload" href="./js/game/game.js">
+  <script type="module" src="./js/main.js?v=1"></script>
+</body>
+</html>

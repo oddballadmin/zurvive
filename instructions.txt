@@ -1,0 +1,1 @@
+I want to create an over the top horde survival game. I want to use pure typescript and html to make this game. To move the playter, I want to use WASD and my mouse to move. Be creative, I want this to be BEAUTIFUL!

@@ -1,0 +1,17 @@
+{
+  "name": "zurvive",
+  "version": "0.1.0",
+  "description": "Over-the-top horde survival browser game in pure TypeScript + HTML Canvas.",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "serve": "npm run build && http-server ./public -c-1 --cors --port 5173",
+    "serve-static": "http-server ./public -c-1 --cors --port 5173",
+    "dev": "concurrently \"npm:watch\" \"npm:serve-static\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "http-server": "^14.1.1",
+    "typescript": "^5.4.0"
+  }
+}
